@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Character sheet</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style id="ls">
+html{background:#100e15;color:#ece8f4;font:17px/1.45 system-ui,sans-serif}body{margin:0}
+#lock{min-height:100vh;display:grid;place-items:center;padding:20px;box-sizing:border-box}
+#lock form{width:100%;max-width:320px;display:grid;gap:12px}#lock h1{font-size:24px;font-weight:500;margin:0}
+#lock input,#lock button{font:inherit;padding:11px 14px;border-radius:8px;border:1px solid #6f668c;background:#1b1824;color:inherit;width:100%;box-sizing:border-box}
+#lock button{background:#b6a6d4;color:#15121c;border-color:#b6a6d4;font-weight:600;cursor:pointer}#lock button:disabled{opacity:.6}
+#lock :focus-visible{outline:2px solid #d9cdf2;outline-offset:2px}#lm{margin:0;min-height:1.45em;color:#ffb0a0}
+</style></head><body>
+<main id="lock"><form id="lf0" hidden><h1>Character sheet</h1><label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" required><button id="lb">Open</button></form><p id="lm" role="status">Opening...</p></main>
+<script src="vendor/firebase.js"></script>
+<script src="firebase-config.js"></script>
+<script src="firebase-db.js"></script>
+<script src="open.js"></script>
+</body></html>
